@@ -1,0 +1,5 @@
+El uso responsable de la información, la participación ciudadana y las herramientas de control de versiones como Git comparten un pilar fundamental: la transparencia y la construcción colectiva de la verdad. En el entorno digital, verificar los datos antes de compartirlos evita la propagación de noticias falsas, lo que a su vez fortalece la participación ciudadana al permitir que las personas tomen decisiones democráticas informadas y conscientes.
+
+
+Por su parte, Git traslada este principio ético al ámbito del trabajo técnico. Al registrar con precisión quién hizo cada cambio, cuándo y por qué (a través de los mensajes de commit), Git funciona como una bitácora democrática donde el conocimiento no se manipula en la sombra, sino que se audita y valida de forma comunitaria. Así, la responsabilidad informativa, el debate ciudadano y el desarrollo de software se unen bajo una misma regla: la trazabilidad y la honestidad son indispensables para construir una sociedad y una tecnología confiables.
+ 
